@@ -8,6 +8,8 @@ interface PlaceholderScreenProps {
   title: string;
   body: string;
   note?: string; // 이 화면이 다음 단계에서 만들어진다는 안내
+  backHref?: string;
+  backLabel?: string;
 }
 
 /*
@@ -15,7 +17,15 @@ interface PlaceholderScreenProps {
   아직 구현 전이라, 클릭 흐름이 끊기지 않게 도착 지점만 보여준다. 각 화면의
   본 구현은 별도 mockup-build 단계에서 한다.
 */
-export function PlaceholderScreen({ badge, icon, title, body, note }: PlaceholderScreenProps) {
+export function PlaceholderScreen({
+  badge,
+  icon,
+  title,
+  body,
+  note,
+  backHref = "/",
+  backLabel = "로그인 화면으로",
+}: PlaceholderScreenProps) {
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center bg-surface px-4 py-10">
       <div className="w-full max-w-[28rem] rounded-lg bg-canvas p-8 text-center shadow-s2">
@@ -30,11 +40,11 @@ export function PlaceholderScreen({ badge, icon, title, body, note }: Placeholde
         {note && <p className="mt-4 text-body-small text-foreground-subtle">{note}</p>}
 
         <Link
-          href="/"
+          href={backHref}
           className="mt-6 inline-flex h-10 items-center justify-center gap-1.5 rounded-sm border border-hairline px-4 text-body font-medium text-foreground transition-colors duration-150 hover:bg-surface"
         >
           <ArrowLeft size={16} weight="bold" aria-hidden />
-          로그인 화면으로
+          {backLabel}
         </Link>
       </div>
     </main>
