@@ -9,7 +9,7 @@ import { SegmentedControl } from "@/components/ui/SegmentedControl";
 
 type Mode = "signup" | "login";
 type AccountType = "store" | "hq";
-type DemoAccount = "store" | "hq" | "pending";
+type DemoAccount = "store" | "hq" | "pending" | "admin";
 
 const BRANDS = [
   { value: "lotteria", label: "롯데리아" },
@@ -26,6 +26,7 @@ const DEMO_ACCOUNTS = [
   { value: "store", label: "승인된 점포", route: "/store", hint: "로그인하면 점포 갤러리로 가요." },
   { value: "hq", label: "승인된 본사", route: "/hq", hint: "로그인하면 본사 대시보드로 가요." },
   { value: "pending", label: "승인 대기", route: "/pending", hint: "아직 승인 전이라 대기 화면이 떠요." },
+  { value: "admin", label: "관리자", route: "/admin", hint: "관리자 화면(가입 승인)으로 가요." },
 ] as const;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
