@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Agentation } from "agentation";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -15,6 +16,8 @@ export default function RootLayout({
     <html lang="ko" className="h-full antialiased">
       <body className="min-h-full flex flex-col bg-canvas text-foreground">
         {children}
+        {/* 개발 모드 전용: 실시간 주석/피드백 오버레이 (agentation) */}
+        {process.env.NODE_ENV === "development" && <Agentation />}
       </body>
     </html>
   );
