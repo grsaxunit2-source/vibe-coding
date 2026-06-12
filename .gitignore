@@ -30,9 +30,18 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# --- Next.js ---
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
 # --- 환경변수/시크릿 ---
 .env
 .env.*
+!.env.example
 *.local
 
 # --- 데이터/DB (필요 시 화이트리스트로 조정) ---
