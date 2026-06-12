@@ -1,0 +1,50 @@
+# --- OS ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# --- 편집기/IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- 환경변수/시크릿 ---
+.env
+.env.*
+*.local
+
+# --- 데이터/DB (필요 시 화이트리스트로 조정) ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- 로그/임시 ---
+*.log
+*.tmp
+tmp/
+temp/
+
+# --- Claude Code 로컬 설정 ---
+.claude/settings.local.json
